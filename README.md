@@ -3,7 +3,6 @@
 ![.NET](https://img.shields.io/badge/.NET-8.0-512BD4?style=flat&logo=dotnet)
 ![Redis](https://img.shields.io/badge/Redis-Upstash-DC382D?style=flat&logo=redis)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Supabase-336791?style=flat&logo=postgresql)
-![License](https://img.shields.io/badge/License-MIT-green)
 
 This project demonstrates a robust solution to the **Race Condition** problem in distributed systems using the **RedLock algorithm**. It simulates a real-world "Seat Booking" scenario where multiple users attempt to book the same seat simultaneously, ensuring data consistency and preventing overbooking.
 
